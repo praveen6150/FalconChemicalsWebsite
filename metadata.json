@@ -1,0 +1,6 @@
+{
+  "name": "Falcon Chemicals LLC",
+  "description": "Corporate portal and client portal for Falcon Chemicals LLC featuring hero section authentication, SDS library, and password recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
